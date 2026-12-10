@@ -1,0 +1,17 @@
+body {
+    background-color: #fdf5e6; 
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    text-align: center;
+}
+
+ul {
+    list-style-position: inside;
+    padding: 0;
+}
+footer {
+    margin-top: auto;
+    padding: 20px;
+    background-color: #ffe4b5; 
+}

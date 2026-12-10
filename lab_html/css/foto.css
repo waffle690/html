@@ -1,0 +1,28 @@
+.animals{
+    width: 500px;
+    height: 500px;
+}
+.forest{
+    width: 500px;
+    height: 500px;
+}
+.krokodil{
+    width: 350px;
+    height: 500px;
+}
+body {
+    background-color: #e8f5e9;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+ul {
+    list-style-position: inside;
+    padding: 0;
+}
+footer {
+    margin-top: auto;
+    padding: 20px;
+    background-color: #ffe4b5;
+}
